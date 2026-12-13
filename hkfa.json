@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T17:06:11+08:00",
+  "updatedAt": "2026-12-13T17:21:09+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -45520,7 +45520,7 @@
       "away": "和富九龍城",
       "venue": "香港足球會足球場",
       "status": "live",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "detail": {
         "attendance": 0,
@@ -45834,6 +45834,12 @@
             "type": "yellow",
             "name": "莊文歷",
             "minute": "26"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "洛迪古斯",
+            "minute": "39"
           }
         ]
       }
@@ -45882,9 +45888,9 @@
       "home": "東方",
       "away": "傑志",
       "venue": "旺角大球場",
-      "status": "finished",
-      "homeScore": 0,
-      "awayScore": 0,
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
       "detail": {
         "attendance": 0,
         "referees": [
@@ -54450,52 +54456,6 @@
   ],
   "results": [
     {
-      "id": "hkfa-49967",
-      "date": "2026-12-13",
-      "time": "18:00",
-      "competition": "中銀人壽香港超級聯賽",
-      "home": "東方",
-      "away": "傑志",
-      "venue": "旺角大球場",
-      "status": "finished",
-      "homeScore": 0,
-      "awayScore": 0,
-      "detail": {
-        "attendance": 0,
-        "referees": [
-          "裁判員：陸建燊",
-          "助理裁判員1：孫銘琛",
-          "助理裁判員2：黃俊傑",
-          "後備裁判員：譚炳煥"
-        ],
-        "homeStats": {
-          "shots": "",
-          "shotsOnTarget": "",
-          "corners": "",
-          "offsides": "",
-          "fouls": "",
-          "saves": "",
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "awayStats": {
-          "shots": "",
-          "shotsOnTarget": "",
-          "corners": "",
-          "offsides": "",
-          "fouls": "",
-          "saves": "",
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "homeLineup": [],
-        "awayLineup": [],
-        "homeBench": [],
-        "awayBench": [],
-        "events": []
-      }
-    },
-    {
       "id": "hkfa-49965",
       "date": "2026-12-13",
       "time": "15:00",
@@ -58814,6 +58774,18 @@
       "status": "finished",
       "homeScore": 2,
       "awayScore": 0
+    },
+    {
+      "id": "hkfa-51086",
+      "date": "2026-12-04",
+      "time": "20:45",
+      "competition": "香港超級青年聯賽 U18 (第一階段挑戰組)",
+      "home": "浩運",
+      "away": "佳聯元朗",
+      "venue": "跑馬地遊樂場#1",
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1
     }
   ],
   "standings": [
@@ -58844,14 +58816,14 @@
     {
       "rank": 3,
       "team": "傑志",
-      "played": 8,
+      "played": 7,
       "won": 6,
-      "draw": 2,
+      "draw": 1,
       "lost": 0,
       "goalsFor": 21,
       "goalsAgainst": 6,
       "goalDiff": 15,
-      "points": 20
+      "points": 19
     },
     {
       "rank": 4,
@@ -58916,14 +58888,14 @@
     {
       "rank": 9,
       "team": "東方",
-      "played": 9,
+      "played": 8,
       "won": 2,
-      "draw": 2,
+      "draw": 1,
       "lost": 5,
       "goalsFor": 13,
       "goalsAgainst": 15,
       "goalDiff": -2,
-      "points": 8
+      "points": 7
     },
     {
       "rank": 10,
@@ -105615,7 +105587,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T17:06:11+08:00",
+    "lastLiveUpdateAt": "2026-12-13T17:21:09+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -106259,14 +106231,14 @@
         {
           "rank": 3,
           "team": "傑志",
-          "played": 8,
+          "played": 7,
           "won": 6,
-          "draw": 2,
+          "draw": 1,
           "lost": 0,
           "goalsFor": 21,
           "goalsAgainst": 6,
           "goalDiff": 15,
-          "points": 20
+          "points": 19
         },
         {
           "rank": 4,
@@ -106331,14 +106303,14 @@
         {
           "rank": 9,
           "team": "東方",
-          "played": 9,
+          "played": 8,
           "won": 2,
-          "draw": 2,
+          "draw": 1,
           "lost": 5,
           "goalsFor": 13,
           "goalsAgainst": 15,
           "goalDiff": -2,
-          "points": 8
+          "points": 7
         },
         {
           "rank": 10,
@@ -106393,14 +106365,14 @@
         {
           "rank": 3,
           "team": "傑志",
-          "played": 8,
+          "played": 7,
           "won": 6,
-          "draw": 2,
+          "draw": 1,
           "lost": 0,
           "goalsFor": 21,
           "goalsAgainst": 6,
           "goalDiff": 15,
-          "points": 20
+          "points": 19
         },
         {
           "rank": 4,
@@ -106428,6 +106400,18 @@
         },
         {
           "rank": 6,
+          "team": "港會",
+          "played": 8,
+          "won": 3,
+          "draw": 2,
+          "lost": 3,
+          "goalsFor": 10,
+          "goalsAgainst": 15,
+          "goalDiff": -5,
+          "points": 11
+        },
+        {
+          "rank": 7,
           "team": "冠忠南區",
           "played": 9,
           "won": 3,
@@ -106439,31 +106423,7 @@
           "points": 10
         },
         {
-          "rank": 7,
-          "team": "港會",
-          "played": 8,
-          "won": 2,
-          "draw": 3,
-          "lost": 3,
-          "goalsFor": 9,
-          "goalsAgainst": 15,
-          "goalDiff": -6,
-          "points": 9
-        },
-        {
           "rank": 8,
-          "team": "東方",
-          "played": 9,
-          "won": 2,
-          "draw": 2,
-          "lost": 5,
-          "goalsFor": 13,
-          "goalsAgainst": 15,
-          "goalDiff": -2,
-          "points": 8
-        },
-        {
-          "rank": 9,
           "team": "至尊沙田",
           "played": 9,
           "won": 2,
@@ -106473,6 +106433,18 @@
           "goalsAgainst": 20,
           "goalDiff": -9,
           "points": 8
+        },
+        {
+          "rank": 9,
+          "team": "東方",
+          "played": 8,
+          "won": 2,
+          "draw": 1,
+          "lost": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 15,
+          "goalDiff": -2,
+          "points": 7
         },
         {
           "rank": 10,
@@ -106491,12 +106463,12 @@
           "team": "和富九龍城",
           "played": 9,
           "won": 1,
-          "draw": 3,
-          "lost": 5,
+          "draw": 2,
+          "lost": 6,
           "goalsFor": 8,
-          "goalsAgainst": 19,
-          "goalDiff": -11,
-          "points": 6
+          "goalsAgainst": 20,
+          "goalDiff": -12,
+          "points": 5
         }
       ],
       "liveMatchIds": [
