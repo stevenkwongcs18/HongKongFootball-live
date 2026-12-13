@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T18:51:14+08:00",
+  "updatedAt": "2026-12-13T19:21:10+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -45968,7 +45968,7 @@
       "away": "傑志",
       "venue": "旺角大球場",
       "status": "live",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 3,
       "detail": {
         "attendance": 0,
@@ -45995,7 +45995,7 @@
           "offsides": "",
           "fouls": "",
           "saves": "",
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         "homeLineup": [
@@ -46307,6 +46307,32 @@
             "type": "goal",
             "name": "艾華頓",
             "minute": "45"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "王飛揚",
+            "minute": "HT",
+            "replaces": "林衍廷"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "陳丞臻",
+            "minute": "HT",
+            "replaces": "阿祖安"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "艾華頓",
+            "minute": "50"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "馬高斯",
+            "minute": "52"
           }
         ]
       }
@@ -106372,7 +106398,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T18:51:14+08:00",
+    "lastLiveUpdateAt": "2026-12-13T19:21:10+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -107155,8 +107181,8 @@
           "draw": 1,
           "lost": 0,
           "goalsFor": 24,
-          "goalsAgainst": 7,
-          "goalDiff": 17,
+          "goalsAgainst": 8,
+          "goalDiff": 16,
           "points": 22
         },
         {
@@ -107226,9 +107252,9 @@
           "won": 2,
           "draw": 1,
           "lost": 6,
-          "goalsFor": 14,
+          "goalsFor": 15,
           "goalsAgainst": 18,
-          "goalDiff": -4,
+          "goalDiff": -3,
           "points": 7
         },
         {
