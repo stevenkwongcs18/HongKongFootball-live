@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T18:31:18+08:00",
+  "updatedAt": "2026-12-13T18:51:14+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -45968,8 +45968,8 @@
       "away": "傑志",
       "venue": "旺角大球場",
       "status": "live",
-      "homeScore": 0,
-      "awayScore": 2,
+      "homeScore": 1,
+      "awayScore": 3,
       "detail": {
         "attendance": 0,
         "referees": [
@@ -46288,6 +46288,25 @@
             "type": "yellow",
             "name": "柏拉達",
             "minute": "30"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "大久保優",
+            "minute": "40"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "卡馬拉沙",
+            "minute": "44",
+            "replaces": "陳俊樂"
+          },
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "艾華頓",
+            "minute": "45"
           }
         ]
       }
@@ -106353,7 +106372,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T18:31:18+08:00",
+    "lastLiveUpdateAt": "2026-12-13T18:51:14+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -107135,8 +107154,8 @@
           "won": 7,
           "draw": 1,
           "lost": 0,
-          "goalsFor": 23,
-          "goalsAgainst": 6,
+          "goalsFor": 24,
+          "goalsAgainst": 7,
           "goalDiff": 17,
           "points": 22
         },
@@ -107207,8 +107226,8 @@
           "won": 2,
           "draw": 1,
           "lost": 6,
-          "goalsFor": 13,
-          "goalsAgainst": 17,
+          "goalsFor": 14,
+          "goalsAgainst": 18,
           "goalDiff": -4,
           "points": 7
         },
