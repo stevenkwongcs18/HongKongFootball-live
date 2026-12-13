@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T17:21:09+08:00",
+  "updatedAt": "2026-12-13T17:36:11+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -44854,9 +44854,9 @@
       "home": "騰翱",
       "away": "人和",
       "venue": "天業路公園",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "hkfa-50526",
@@ -45423,9 +45423,9 @@
       "home": "佳聯元朗",
       "away": "凱景",
       "venue": "天業路公園",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 5
     },
     {
       "id": "hkfa-50364",
@@ -45435,9 +45435,9 @@
       "home": "晉峰",
       "away": "東昇",
       "venue": "青衣東北公園",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 0
     },
     {
       "id": "hkfa-50529",
@@ -54456,6 +54456,30 @@
   ],
   "results": [
     {
+      "id": "hkfa-50363",
+      "date": "2026-12-13",
+      "time": "15:30",
+      "competition": "甲組聯賽",
+      "home": "佳聯元朗",
+      "away": "凱景",
+      "venue": "天業路公園",
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "id": "hkfa-50364",
+      "date": "2026-12-13",
+      "time": "15:30",
+      "competition": "甲組聯賽",
+      "home": "晉峰",
+      "away": "東昇",
+      "venue": "青衣東北公園",
+      "status": "finished",
+      "homeScore": 4,
+      "awayScore": 0
+    },
+    {
       "id": "hkfa-49965",
       "date": "2026-12-13",
       "time": "15:00",
@@ -54855,6 +54879,18 @@
           }
         ]
       }
+    },
+    {
+      "id": "hkfa-50362",
+      "date": "2026-12-13",
+      "time": "13:30",
+      "competition": "甲組聯賽",
+      "home": "騰翱",
+      "away": "人和",
+      "venue": "天業路公園",
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "id": "hkfa-50367",
@@ -58749,42 +58785,6 @@
       "venue": "石硤尾公園",
       "status": "finished",
       "homeScore": 2,
-      "awayScore": 1
-    },
-    {
-      "id": "hkfa-51075",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "competition": "香港超級青年聯賽 U18 (第一階段爭標組)",
-      "home": "傑志",
-      "away": "港會",
-      "venue": "廣福公園",
-      "status": "finished",
-      "homeScore": 3,
-      "awayScore": 1
-    },
-    {
-      "id": "hkfa-51076",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "competition": "香港超級青年聯賽 U18 (第一階段爭標組)",
-      "home": "和富九龍城",
-      "away": "港峰",
-      "venue": "九龍灣公園",
-      "status": "finished",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": "hkfa-51086",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "competition": "香港超級青年聯賽 U18 (第一階段挑戰組)",
-      "home": "浩運",
-      "away": "佳聯元朗",
-      "venue": "跑馬地遊樂場#1",
-      "status": "finished",
-      "homeScore": 1,
       "awayScore": 1
     }
   ],
@@ -105587,7 +105587,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T17:21:09+08:00",
+    "lastLiveUpdateAt": "2026-12-13T17:36:11+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -106933,50 +106933,50 @@
         {
           "rank": 1,
           "team": "晉峰",
-          "played": 12,
-          "won": 10,
+          "played": 13,
+          "won": 11,
           "draw": 2,
           "lost": 0,
-          "goalsFor": 60,
+          "goalsFor": 64,
           "goalsAgainst": 14,
-          "goalDiff": 46,
-          "points": 32
+          "goalDiff": 50,
+          "points": 35
         },
         {
           "rank": 2,
-          "team": "佳聯元朗",
-          "played": 12,
+          "team": "人和",
+          "played": 13,
           "won": 9,
-          "draw": 1,
+          "draw": 2,
           "lost": 2,
-          "goalsFor": 30,
-          "goalsAgainst": 8,
-          "goalDiff": 22,
-          "points": 28
+          "goalsFor": 31,
+          "goalsAgainst": 14,
+          "goalDiff": 17,
+          "points": 29
         },
         {
           "rank": 3,
-          "team": "人和",
-          "played": 12,
-          "won": 8,
-          "draw": 2,
-          "lost": 2,
-          "goalsFor": 28,
+          "team": "佳聯元朗",
+          "played": 13,
+          "won": 9,
+          "draw": 1,
+          "lost": 3,
+          "goalsFor": 33,
           "goalsAgainst": 13,
-          "goalDiff": 15,
-          "points": 26
+          "goalDiff": 20,
+          "points": 28
         },
         {
           "rank": 4,
           "team": "凱景",
-          "played": 12,
-          "won": 6,
+          "played": 13,
+          "won": 7,
           "draw": 4,
           "lost": 2,
-          "goalsFor": 27,
-          "goalsAgainst": 17,
-          "goalDiff": 10,
-          "points": 22
+          "goalsFor": 32,
+          "goalsAgainst": 20,
+          "goalDiff": 12,
+          "points": 25
         },
         {
           "rank": 5,
@@ -106993,13 +106993,13 @@
         {
           "rank": 6,
           "team": "東昇",
-          "played": 12,
+          "played": 13,
           "won": 5,
           "draw": 3,
-          "lost": 4,
+          "lost": 5,
           "goalsFor": 17,
-          "goalsAgainst": 13,
-          "goalDiff": 4,
+          "goalsAgainst": 17,
+          "goalDiff": 0,
           "points": 18
         },
         {
@@ -107089,13 +107089,13 @@
         {
           "rank": 14,
           "team": "騰翱",
-          "played": 11,
+          "played": 12,
           "won": 1,
           "draw": 3,
-          "lost": 7,
-          "goalsFor": 13,
-          "goalsAgainst": 25,
-          "goalDiff": -12,
+          "lost": 8,
+          "goalsFor": 14,
+          "goalsAgainst": 28,
+          "goalDiff": -14,
           "points": 6
         }
       ]
