@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T15:21:09+08:00",
+  "updatedAt": "2026-12-13T15:51:09+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -44830,9 +44830,9 @@
       "home": "浩運",
       "away": "深水埗",
       "venue": "香港足球會足球場",
-      "status": "scheduled",
-      "homeScore": null,
-      "awayScore": null
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "id": "hkfa-50360",
@@ -54015,6 +54015,18 @@
   ],
   "results": [
     {
+      "id": "hkfa-50367",
+      "date": "2026-12-13",
+      "time": "13:15",
+      "competition": "甲組聯賽",
+      "home": "浩運",
+      "away": "深水埗",
+      "venue": "香港足球會足球場",
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
       "id": "hkfa-50989",
       "date": "2026-12-12",
       "time": "21:00",
@@ -57944,18 +57956,6 @@
       "status": "finished",
       "homeScore": 1,
       "awayScore": 3
-    },
-    {
-      "id": "hkfa-51447",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "competition": "賽馬會青少年足球聯賽(U18-B組聯賽)",
-      "home": "屯門U18",
-      "away": "東區 U18",
-      "venue": "天水圍運動場",
-      "status": "finished",
-      "homeScore": 3,
-      "awayScore": 1
     }
   ],
   "standings": [
@@ -104757,7 +104757,7 @@
     "competitionCount": 71,
     "matchDetails": 87,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T15:21:09+08:00",
+    "lastLiveUpdateAt": "2026-12-13T15:51:09+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -106211,13 +106211,13 @@
         {
           "rank": 10,
           "team": "深水埗",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "draw": 1,
-          "lost": 8,
-          "goalsFor": 10,
-          "goalsAgainst": 21,
-          "goalDiff": -11,
+          "lost": 9,
+          "goalsFor": 12,
+          "goalsAgainst": 24,
+          "goalDiff": -12,
           "points": 10
         },
         {
@@ -106246,6 +106246,18 @@
         },
         {
           "rank": 13,
+          "team": "浩運",
+          "played": 13,
+          "won": 2,
+          "draw": 1,
+          "lost": 10,
+          "goalsFor": 15,
+          "goalsAgainst": 38,
+          "goalDiff": -23,
+          "points": 7
+        },
+        {
+          "rank": 14,
           "team": "騰翱",
           "played": 11,
           "won": 1,
@@ -106255,18 +106267,6 @@
           "goalsAgainst": 25,
           "goalDiff": -12,
           "points": 6
-        },
-        {
-          "rank": 14,
-          "team": "浩運",
-          "played": 12,
-          "won": 1,
-          "draw": 1,
-          "lost": 10,
-          "goalsFor": 12,
-          "goalsAgainst": 36,
-          "goalDiff": -24,
-          "points": 4
         }
       ]
     },
