@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T18:21:18+08:00",
+  "updatedAt": "2026-12-13T18:31:18+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -45519,11 +45519,11 @@
       "home": "港會",
       "away": "和富九龍城",
       "venue": "香港足球會足球場",
-      "status": "live",
+      "status": "finished",
       "homeScore": 1,
       "awayScore": 1,
       "detail": {
-        "attendance": 0,
+        "attendance": 323,
         "referees": [
           "裁判員：黃偉倫",
           "助理裁判員(一)：SARAO",
@@ -45969,7 +45969,7 @@
       "venue": "旺角大球場",
       "status": "live",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 2,
       "detail": {
         "attendance": 0,
         "referees": [
@@ -45985,7 +45985,7 @@
           "offsides": "",
           "fouls": "",
           "saves": "",
-          "yellowCards": 0,
+          "yellowCards": 1,
           "redCards": 0
         },
         "awayStats": {
@@ -46276,6 +46276,18 @@
             "type": "goal",
             "name": "利亞拿",
             "minute": "18"
+          },
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "艾華頓",
+            "minute": "27"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "柏拉達",
+            "minute": "30"
           }
         ]
       }
@@ -54810,6 +54822,418 @@
   ],
   "results": [
     {
+      "id": "hkfa-49966",
+      "date": "2026-12-13",
+      "time": "16:30",
+      "competition": "中銀人壽香港超級聯賽",
+      "home": "港會",
+      "away": "和富九龍城",
+      "venue": "香港足球會足球場",
+      "status": "finished",
+      "homeScore": 1,
+      "awayScore": 1,
+      "detail": {
+        "attendance": 323,
+        "referees": [
+          "裁判員：黃偉倫",
+          "助理裁判員(一)：SARAO",
+          "助理裁判員(二)：鄭子軒",
+          "後備裁判員 ：胡春星"
+        ],
+        "homeStats": {
+          "shots": "",
+          "shotsOnTarget": "",
+          "corners": "",
+          "offsides": "",
+          "fouls": "",
+          "saves": "",
+          "yellowCards": 2,
+          "redCards": 0
+        },
+        "awayStats": {
+          "shots": "",
+          "shotsOnTarget": "",
+          "corners": "",
+          "offsides": "",
+          "fouls": "",
+          "saves": "",
+          "yellowCards": 2,
+          "redCards": 1
+        },
+        "homeLineup": [
+          {
+            "name": "潘尚希",
+            "number": "25",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "杜國樑",
+            "number": "4",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "林遼太",
+            "number": "5",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "韋斯頓",
+            "number": "8",
+            "position": "",
+            "captain": true
+          },
+          {
+            "name": "洛迪古斯",
+            "number": "9",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "高文",
+            "number": "10",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "莊文歷",
+            "number": "11",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "奧斯卡",
+            "number": "16",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "姚浩明",
+            "number": "19",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "歷祈活",
+            "number": "40",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "彬尼",
+            "number": "44",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "張桂華",
+            "number": "1",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "姜浚賢",
+            "number": "4",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "迪高",
+            "number": "5",
+            "position": "CM",
+            "captain": false
+          },
+          {
+            "name": "米基爾",
+            "number": "7",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "邵昀俊",
+            "number": "8",
+            "position": "MF",
+            "captain": false
+          },
+          {
+            "name": "列基美",
+            "number": "10",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "金旼燮",
+            "number": "14",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "嚴啟倬",
+            "number": "20",
+            "position": "CB",
+            "captain": false
+          },
+          {
+            "name": "曾錦濤",
+            "number": "21",
+            "position": "RB",
+            "captain": true
+          },
+          {
+            "name": "山齊士",
+            "number": "24",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "封天詠",
+            "number": "95",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "homeBench": [
+          {
+            "name": "麥梓軒",
+            "number": "18",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "王子聰",
+            "number": "95",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "楊學敏",
+            "number": "2",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "博偉程",
+            "number": "3",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "關鎧浚",
+            "number": "12",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "何東霖",
+            "number": "14",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "詹皓臻",
+            "number": "22",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "黃浩翔",
+            "number": "28",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "麥根尼高",
+            "number": "67",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "李宗恒",
+            "number": "71",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "林澔希",
+            "number": "97",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "陳浩嘉",
+            "number": "99",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "awayBench": [
+          {
+            "name": "鄺天樂",
+            "number": "22",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "梁曉陽",
+            "number": "66",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "余沛康",
+            "number": "2",
+            "position": "LB",
+            "captain": false
+          },
+          {
+            "name": "陳傲軒",
+            "number": "11",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "羅焯熙",
+            "number": "12",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "郭縉諾",
+            "number": "17",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "馬斐",
+            "number": "18",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "何瀧浩",
+            "number": "23",
+            "position": "CM",
+            "captain": false
+          },
+          {
+            "name": "黃曉嵐",
+            "number": "31",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "連朗狄",
+            "number": "37",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "王樂一",
+            "number": "91",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "events": [
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "莊文歷",
+            "minute": "26"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "洛迪古斯",
+            "minute": "39"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "曾錦濤",
+            "minute": "64",
+            "replaces": "陳傲軒"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "封天詠",
+            "minute": "64",
+            "replaces": "羅焯熙"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "奧斯卡",
+            "minute": "66"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "嚴啟倬",
+            "minute": "66"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "莊文歷",
+            "minute": "68",
+            "replaces": "麥根尼高"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "奧斯卡",
+            "minute": "68",
+            "replaces": "何東霖"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "洛迪古斯",
+            "minute": "68",
+            "replaces": "黃浩翔"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "杜國樑",
+            "minute": "71",
+            "replaces": "詹皓臻"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "金旼燮",
+            "minute": "80",
+            "replaces": "余沛康"
+          },
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "列基美",
+            "minute": "82"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "嚴啟倬",
+            "minute": "90"
+          },
+          {
+            "side": "away",
+            "type": "red",
+            "name": "嚴啟倬",
+            "minute": "90"
+          }
+        ]
+      }
+    },
+    {
       "id": "hkfa-50361",
       "date": "2026-12-13",
       "time": "15:30",
@@ -59128,18 +59552,6 @@
       "status": "finished",
       "homeScore": 4,
       "awayScore": 2
-    },
-    {
-      "id": "hkfa-51268",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "competition": "賽馬會青少年足球聯賽(U13-E組聯賽)",
-      "home": "崇創首飾 U13",
-      "away": "中西區 U13",
-      "venue": "跑馬地遊樂場#5",
-      "status": "finished",
-      "homeScore": 0,
-      "awayScore": 2
     }
   ],
   "standings": [
@@ -59218,14 +59630,14 @@
     {
       "rank": 7,
       "team": "港會",
-      "played": 7,
+      "played": 8,
       "won": 2,
-      "draw": 2,
+      "draw": 3,
       "lost": 3,
-      "goalsFor": 9,
-      "goalsAgainst": 15,
+      "goalsFor": 10,
+      "goalsAgainst": 16,
       "goalDiff": -6,
-      "points": 8
+      "points": 9
     },
     {
       "rank": 8,
@@ -59254,14 +59666,14 @@
     {
       "rank": 10,
       "team": "和富九龍城",
-      "played": 8,
+      "played": 9,
       "won": 1,
-      "draw": 2,
+      "draw": 3,
       "lost": 5,
-      "goalsFor": 8,
-      "goalsAgainst": 19,
+      "goalsFor": 9,
+      "goalsAgainst": 20,
       "goalDiff": -11,
-      "points": 5
+      "points": 6
     },
     {
       "rank": 11,
@@ -105941,7 +106353,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T18:21:18+08:00",
+    "lastLiveUpdateAt": "2026-12-13T18:31:18+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -106633,14 +107045,14 @@
         {
           "rank": 7,
           "team": "港會",
-          "played": 7,
+          "played": 8,
           "won": 2,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "goalsFor": 9,
-          "goalsAgainst": 15,
+          "goalsFor": 10,
+          "goalsAgainst": 16,
           "goalDiff": -6,
-          "points": 8
+          "points": 9
         },
         {
           "rank": 8,
@@ -106669,14 +107081,14 @@
         {
           "rank": 10,
           "team": "和富九龍城",
-          "played": 8,
+          "played": 9,
           "won": 1,
-          "draw": 2,
+          "draw": 3,
           "lost": 5,
-          "goalsFor": 8,
-          "goalsAgainst": 19,
+          "goalsFor": 9,
+          "goalsAgainst": 20,
           "goalDiff": -11,
-          "points": 5
+          "points": 6
         },
         {
           "rank": 11,
@@ -106723,9 +107135,9 @@
           "won": 7,
           "draw": 1,
           "lost": 0,
-          "goalsFor": 22,
+          "goalsFor": 23,
           "goalsAgainst": 6,
-          "goalDiff": 16,
+          "goalDiff": 17,
           "points": 22
         },
         {
@@ -106796,8 +107208,8 @@
           "draw": 1,
           "lost": 6,
           "goalsFor": 13,
-          "goalsAgainst": 16,
-          "goalDiff": -3,
+          "goalsAgainst": 17,
+          "goalDiff": -4,
           "points": 7
         },
         {
@@ -106826,7 +107238,6 @@
         }
       ],
       "liveMatchIds": [
-        "hkfa-49966",
         "hkfa-49967"
       ]
     },
