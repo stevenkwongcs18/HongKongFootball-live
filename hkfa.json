@@ -2557,7 +2557,7 @@
   "source": "https://www.hkfa.com/competitions/fixtures?year=2026-2027",
   "competition": "香港足球總會",
   "season": "2026-2027",
-  "updatedAt": "2026-12-13T19:31:21+08:00",
+  "updatedAt": "2026-12-13T20:14:27+08:00",
   "matches": [
     {
       "id": "hkfa-49913",
@@ -45967,11 +45967,11 @@
       "home": "東方",
       "away": "傑志",
       "venue": "旺角大球場",
-      "status": "live",
-      "homeScore": 2,
+      "status": "finished",
+      "homeScore": 3,
       "awayScore": 3,
       "detail": {
-        "attendance": 0,
+        "attendance": 1021,
         "referees": [
           "裁判員：陸建燊",
           "助理裁判員1：孫銘琛",
@@ -45985,7 +45985,7 @@
           "offsides": "",
           "fouls": "",
           "saves": "",
-          "yellowCards": 1,
+          "yellowCards": 3,
           "redCards": 0
         },
         "awayStats": {
@@ -45995,7 +45995,7 @@
           "offsides": "",
           "fouls": "",
           "saves": "",
-          "yellowCards": 3,
+          "yellowCards": 6,
           "redCards": 0
         },
         "homeLineup": [
@@ -46366,6 +46366,56 @@
             "type": "yellow",
             "name": "利亞倫",
             "minute": "71"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "杜度",
+            "minute": "77"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "馬高斯山度士",
+            "minute": "79",
+            "replaces": "甘智健"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "利亞倫",
+            "minute": "79",
+            "replaces": "祖連奴"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "阿祖安",
+            "minute": "90+1"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "明加索夫",
+            "minute": "90+1"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "林衍廷",
+            "minute": "90+1"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "林衍廷",
+            "minute": "90+3"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "羅振庭",
+            "minute": "90+6"
           }
         ]
       }
@@ -54900,6 +54950,467 @@
   ],
   "results": [
     {
+      "id": "hkfa-49967",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "competition": "中銀人壽香港超級聯賽",
+      "home": "東方",
+      "away": "傑志",
+      "venue": "旺角大球場",
+      "status": "finished",
+      "homeScore": 3,
+      "awayScore": 3,
+      "detail": {
+        "attendance": 1021,
+        "referees": [
+          "裁判員：陸建燊",
+          "助理裁判員1：孫銘琛",
+          "助理裁判員2：黃俊傑",
+          "後備裁判員：譚炳煥"
+        ],
+        "homeStats": {
+          "shots": "",
+          "shotsOnTarget": "",
+          "corners": "",
+          "offsides": "",
+          "fouls": "",
+          "saves": "",
+          "yellowCards": 3,
+          "redCards": 0
+        },
+        "awayStats": {
+          "shots": "",
+          "shotsOnTarget": "",
+          "corners": "",
+          "offsides": "",
+          "fouls": "",
+          "saves": "",
+          "yellowCards": 6,
+          "redCards": 0
+        },
+        "homeLineup": [
+          {
+            "name": "葉鴻輝",
+            "number": "1",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "柏拉達",
+            "number": "4",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "羅振庭",
+            "number": "6",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "奧基布夫",
+            "number": "8",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "大久保優",
+            "number": "9",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "梁振邦",
+            "number": "16",
+            "position": "",
+            "captain": true
+          },
+          {
+            "name": "羅倫素",
+            "number": "19",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "阿朗素",
+            "number": "20",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "李樂謙",
+            "number": "23",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "馬高斯",
+            "number": "27",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "王飛揚",
+            "number": "65",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "awayLineup": [
+          {
+            "name": "龐焯熙",
+            "number": "17",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "馬高斯山度士",
+            "number": "2",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "利亞拿",
+            "number": "3",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "明加索夫",
+            "number": "7",
+            "position": "",
+            "captain": true
+          },
+          {
+            "name": "卡馬拉沙",
+            "number": "15",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "艾華頓",
+            "number": "18",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "杜度",
+            "number": "20",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "奧比達",
+            "number": "21",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "利亞倫",
+            "number": "24",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "林樂勤",
+            "number": "27",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "陳丞臻",
+            "number": "37",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "homeBench": [
+          {
+            "name": "鍾凱文",
+            "number": "13",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "高俊",
+            "number": "25",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "王力威",
+            "number": "7",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "龍梓軒",
+            "number": "14",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "劉君正",
+            "number": "15",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "拉美利斯",
+            "number": "18",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "李俊霆",
+            "number": "21",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "蕭政",
+            "number": "28",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "林衍廷",
+            "number": "32",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "高銘浩",
+            "number": "33",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "楊棟棋",
+            "number": "42",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "張文浩",
+            "number": "88",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "awayBench": [
+          {
+            "name": "石皓心",
+            "number": "23",
+            "position": "GK",
+            "captain": false
+          },
+          {
+            "name": "慈英",
+            "number": "6",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "鄭展龍",
+            "number": "8",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "阿祖安",
+            "number": "9",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "甘智健",
+            "number": "14",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "陳俊樂",
+            "number": "16",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "祖連奴",
+            "number": "30",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "李兆軒",
+            "number": "40",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "梁鉅聰",
+            "number": "43",
+            "position": "",
+            "captain": false
+          },
+          {
+            "name": "余靖瑋",
+            "number": "47",
+            "position": "",
+            "captain": false
+          }
+        ],
+        "events": [
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "利亞拿",
+            "minute": "18"
+          },
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "艾華頓",
+            "minute": "27"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "柏拉達",
+            "minute": "30"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "大久保優",
+            "minute": "40"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "卡馬拉沙",
+            "minute": "44",
+            "replaces": "陳俊樂"
+          },
+          {
+            "side": "away",
+            "type": "goal",
+            "name": "艾華頓",
+            "minute": "45"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "王飛揚",
+            "minute": "HT",
+            "replaces": "林衍廷"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "陳丞臻",
+            "minute": "HT",
+            "replaces": "阿祖安"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "艾華頓",
+            "minute": "50"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "馬高斯",
+            "minute": "52"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "李樂謙",
+            "minute": "67",
+            "replaces": "李俊霆"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "奧比達",
+            "minute": "70",
+            "replaces": "慈英"
+          },
+          {
+            "side": "home",
+            "type": "sub",
+            "name": "奧基布夫",
+            "minute": "70",
+            "replaces": "拉美利斯"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "馬高斯山度士",
+            "minute": "71"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "利亞倫",
+            "minute": "71"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "杜度",
+            "minute": "77"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "馬高斯山度士",
+            "minute": "79",
+            "replaces": "甘智健"
+          },
+          {
+            "side": "away",
+            "type": "sub",
+            "name": "利亞倫",
+            "minute": "79",
+            "replaces": "祖連奴"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "阿祖安",
+            "minute": "90+1"
+          },
+          {
+            "side": "away",
+            "type": "yellow",
+            "name": "明加索夫",
+            "minute": "90+1"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "林衍廷",
+            "minute": "90+1"
+          },
+          {
+            "side": "home",
+            "type": "goal",
+            "name": "林衍廷",
+            "minute": "90+3"
+          },
+          {
+            "side": "home",
+            "type": "yellow",
+            "name": "羅振庭",
+            "minute": "90+6"
+          }
+        ]
+      }
+    },
+    {
       "id": "hkfa-49966",
       "date": "2026-12-13",
       "time": "16:30",
@@ -59618,18 +60129,6 @@
       "status": "finished",
       "homeScore": 1,
       "awayScore": 2
-    },
-    {
-      "id": "hkfa-51299",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "competition": "賽馬會青少年足球聯賽(U14-C組聯賽)",
-      "home": "葵青U14",
-      "away": "灣仔 U14",
-      "venue": "跑馬地遊樂場#5",
-      "status": "finished",
-      "homeScore": 4,
-      "awayScore": 2
     }
   ],
   "standings": [
@@ -59660,14 +60159,14 @@
     {
       "rank": 3,
       "team": "傑志",
-      "played": 7,
+      "played": 8,
       "won": 6,
-      "draw": 1,
+      "draw": 2,
       "lost": 0,
-      "goalsFor": 21,
-      "goalsAgainst": 6,
+      "goalsFor": 24,
+      "goalsAgainst": 9,
       "goalDiff": 15,
-      "points": 19
+      "points": 20
     },
     {
       "rank": 4,
@@ -59719,6 +60218,30 @@
     },
     {
       "rank": 8,
+      "team": "東方",
+      "played": 9,
+      "won": 2,
+      "draw": 2,
+      "lost": 5,
+      "goalsFor": 16,
+      "goalsAgainst": 18,
+      "goalDiff": -2,
+      "points": 8
+    },
+    {
+      "rank": 9,
+      "team": "至尊沙田",
+      "played": 9,
+      "won": 2,
+      "draw": 2,
+      "lost": 5,
+      "goalsFor": 11,
+      "goalsAgainst": 20,
+      "goalDiff": -9,
+      "points": 8
+    },
+    {
+      "rank": 10,
       "team": "標準流浪",
       "played": 11,
       "won": 1,
@@ -59730,19 +60253,7 @@
       "points": 7
     },
     {
-      "rank": 9,
-      "team": "東方",
-      "played": 8,
-      "won": 2,
-      "draw": 1,
-      "lost": 5,
-      "goalsFor": 13,
-      "goalsAgainst": 15,
-      "goalDiff": -2,
-      "points": 7
-    },
-    {
-      "rank": 10,
+      "rank": 11,
       "team": "和富九龍城",
       "played": 9,
       "won": 1,
@@ -59752,18 +60263,6 @@
       "goalsAgainst": 20,
       "goalDiff": -11,
       "points": 6
-    },
-    {
-      "rank": 11,
-      "team": "至尊沙田",
-      "played": 9,
-      "won": 2,
-      "draw": 2,
-      "lost": 5,
-      "goalsFor": 11,
-      "goalsAgainst": 20,
-      "goalDiff": -9,
-      "points": 8
     }
   ],
   "teams": [
@@ -106431,7 +106930,7 @@
     "competitionCount": 71,
     "matchDetails": 89,
     "matchDetailSource": "https://www.hkfa.com/competitions/result/{id}/detail",
-    "lastLiveUpdateAt": "2026-12-13T19:31:21+08:00",
+    "lastLiveUpdateAt": "2026-12-13T20:14:27+08:00",
     "liveSource": "https://www.hkfa.com/competitions/fixtures?year=2026-2027&date=2026-12-13&page=1",
     "standingsSource": "Computed from HKFA finished results (香港超級聯賽); verified against HKFA official resultTable on https://www.hkfa.com/hkpl",
     "standingsUpdatedAt": "2026-12-13"
@@ -107075,148 +107574,14 @@
         {
           "rank": 3,
           "team": "傑志",
-          "played": 7,
+          "played": 8,
           "won": 6,
-          "draw": 1,
+          "draw": 2,
           "lost": 0,
-          "goalsFor": 21,
-          "goalsAgainst": 6,
-          "goalDiff": 15,
-          "points": 19
-        },
-        {
-          "rank": 4,
-          "team": "大埔",
-          "played": 9,
-          "won": 4,
-          "draw": 1,
-          "lost": 4,
-          "goalsFor": 17,
-          "goalsAgainst": 14,
-          "goalDiff": 3,
-          "points": 13
-        },
-        {
-          "rank": 5,
-          "team": "東區",
-          "played": 9,
-          "won": 3,
-          "draw": 2,
-          "lost": 4,
-          "goalsFor": 16,
-          "goalsAgainst": 19,
-          "goalDiff": -3,
-          "points": 11
-        },
-        {
-          "rank": 6,
-          "team": "冠忠南區",
-          "played": 9,
-          "won": 3,
-          "draw": 1,
-          "lost": 5,
-          "goalsFor": 13,
-          "goalsAgainst": 16,
-          "goalDiff": -3,
-          "points": 10
-        },
-        {
-          "rank": 7,
-          "team": "港會",
-          "played": 8,
-          "won": 2,
-          "draw": 3,
-          "lost": 3,
-          "goalsFor": 10,
-          "goalsAgainst": 16,
-          "goalDiff": -6,
-          "points": 9
-        },
-        {
-          "rank": 8,
-          "team": "標準流浪",
-          "played": 11,
-          "won": 1,
-          "draw": 4,
-          "lost": 6,
-          "goalsFor": 11,
-          "goalsAgainst": 22,
-          "goalDiff": -11,
-          "points": 7
-        },
-        {
-          "rank": 9,
-          "team": "東方",
-          "played": 8,
-          "won": 2,
-          "draw": 1,
-          "lost": 5,
-          "goalsFor": 13,
-          "goalsAgainst": 15,
-          "goalDiff": -2,
-          "points": 7
-        },
-        {
-          "rank": 10,
-          "team": "和富九龍城",
-          "played": 9,
-          "won": 1,
-          "draw": 3,
-          "lost": 5,
-          "goalsFor": 9,
-          "goalsAgainst": 20,
-          "goalDiff": -11,
-          "points": 6
-        },
-        {
-          "rank": 11,
-          "team": "至尊沙田",
-          "played": 9,
-          "won": 2,
-          "draw": 2,
-          "lost": 5,
-          "goalsFor": 11,
-          "goalsAgainst": 20,
-          "goalDiff": -9,
-          "points": 8
-        }
-      ],
-      "live": [
-        {
-          "rank": 1,
-          "team": "理文",
-          "played": 9,
-          "won": 8,
-          "draw": 0,
-          "lost": 1,
-          "goalsFor": 19,
-          "goalsAgainst": 7,
-          "goalDiff": 12,
-          "points": 24
-        },
-        {
-          "rank": 2,
-          "team": "高力北區",
-          "played": 10,
-          "won": 7,
-          "draw": 2,
-          "lost": 1,
           "goalsFor": 24,
           "goalsAgainst": 9,
           "goalDiff": 15,
-          "points": 23
-        },
-        {
-          "rank": 3,
-          "team": "傑志",
-          "played": 8,
-          "won": 7,
-          "draw": 1,
-          "lost": 0,
-          "goalsFor": 24,
-          "goalsAgainst": 8,
-          "goalDiff": 16,
-          "points": 22
+          "points": 20
         },
         {
           "rank": 4,
@@ -107268,6 +107633,18 @@
         },
         {
           "rank": 8,
+          "team": "東方",
+          "played": 9,
+          "won": 2,
+          "draw": 2,
+          "lost": 5,
+          "goalsFor": 16,
+          "goalsAgainst": 18,
+          "goalDiff": -2,
+          "points": 8
+        },
+        {
+          "rank": 9,
           "team": "至尊沙田",
           "played": 9,
           "won": 2,
@@ -107277,18 +107654,6 @@
           "goalsAgainst": 20,
           "goalDiff": -9,
           "points": 8
-        },
-        {
-          "rank": 9,
-          "team": "東方",
-          "played": 9,
-          "won": 2,
-          "draw": 1,
-          "lost": 6,
-          "goalsFor": 15,
-          "goalsAgainst": 18,
-          "goalDiff": -3,
-          "points": 7
         },
         {
           "rank": 10,
@@ -107314,9 +107679,6 @@
           "goalDiff": -11,
           "points": 6
         }
-      ],
-      "liveMatchIds": [
-        "hkfa-49967"
       ]
     },
     "乙組聯賽": {
